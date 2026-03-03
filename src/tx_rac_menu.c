@@ -833,10 +833,10 @@ static const u8 sText_Description_Features_RTC_Type_FakeRTC[]         = _("Use a
 static const u8 sText_Description_Features_ItemDrop_On[]              = _("Wild {PKMN} will drop their hold item\nafter defeating them.");
 static const u8 sText_Description_Features_ItemDrop_Off[]             = _("Wild {PKMN} items will be only obtainable\nvia capture or THIEF.");
 static const u8 sText_Description_Features_ShinyChance_8192[]         = _("Very low chance of SHINY encounter.\nDefault chance from Generation III.");
-static const u8 sText_Description_Features_ShinyChance_4096[]         = _("Low chance of SHINY encounter.\nDefault chance from Generation VI+.");
-static const u8 sText_Description_Features_ShinyChance_2048[]         = _("Decent chance of SHINY encounter.");
-static const u8 sText_Description_Features_ShinyChance_1024[]         = _("High chance of SHINY encounter.");
-static const u8 sText_Description_Features_ShinyChance_512[]          = _("Very high chance of SHINY encounter.");
+static const u8 sText_Description_Features_ShinyChance_4096[]         = _("Fixed 2% chance of SHINY encounter.");
+static const u8 sText_Description_Features_ShinyChance_2048[]         = _("Fixed 10% chance of SHINY encounter.");
+static const u8 sText_Description_Features_ShinyChance_1024[]         = _("Fixed 50% chance of SHINY encounter.");
+static const u8 sText_Description_Features_ShinyChance_512[]          = _("Fixed 90% chance of SHINY encounter.");
 static const u8 sText_Description_Features_EasyFeebas_On[]            = _("FEEBAS is easier to catch and spawns\neverywhere in ROUTE 119.");
 static const u8 sText_Description_Features_EasyFeebas_Off[]           = _("FEEBAS is encountered in random\nspots in ROUTE 119.");
 static const u8 sText_Description_Features_Unlimited_WT_On[]          = _("Enables a daily limit of 3\nWonderTrades. Recommended.");
@@ -2864,10 +2864,10 @@ static void DrawChoices_Challenges_PCHeal(int selection, int y)
 }
 
 static const u8 sText_Challenges_ShinyChance_8192[]   = _("8192");
-static const u8 sText_Challenges_ShinyChance_4096[]   = _("4096");
-static const u8 sText_Challenges_ShinyChance_2048[]   = _("2048");
-static const u8 sText_Challenges_ShinyChance_1024[]   = _("1024");
-static const u8 sText_Challenges_ShinyChance_512[]    = _("512");
+static const u8 sText_Challenges_ShinyChance_4096[]   = _("2%");
+static const u8 sText_Challenges_ShinyChance_2048[]   = _("10%");
+static const u8 sText_Challenges_ShinyChance_1024[]   = _("50%");
+static const u8 sText_Challenges_ShinyChance_512[]    = _("90%");
 static const u8 *const sText_Challenges_ShinyChance_Strings[] = {sText_Challenges_ShinyChance_8192,  sText_Challenges_ShinyChance_4096,  sText_Challenges_ShinyChance_2048,  sText_Challenges_ShinyChance_1024,  sText_Challenges_ShinyChance_512};
 static void DrawChoices_Features_ShinyChance(int selection, int y)
 {

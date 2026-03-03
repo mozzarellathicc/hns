@@ -2371,24 +2371,24 @@ void TryShinyAnimation(u8 battler, struct Pokemon *mon)
             if (shinyValue < SHINY_ODDS)
                 isShiny = TRUE;
         }
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 1/4096
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 2%
         {
-            if (shinyValue < 16)
+            if (shinyValue < 1311)
                 isShiny = TRUE;
         }
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 1/2048
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 10%
         {
-            if (shinyValue < 32)
+            if (shinyValue < 6554)
                 isShiny = TRUE;
         }
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 1/1024
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 50%
         {
-            if (shinyValue < 64)
+            if (shinyValue < 32768)
                 isShiny = TRUE;
         }
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 1/512
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 90%
         {
-            if (shinyValue < 128)
+            if (shinyValue < 58982)
                 isShiny = TRUE;
         }
         

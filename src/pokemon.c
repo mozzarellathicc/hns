@@ -4951,30 +4951,30 @@ void CreateBoxMon(struct BoxPokemon *boxMon, u16 species, u8 level, u8 fixedIV, 
                 value = Random32();
                 shinyValue = GET_SHINY_VALUE(value, personality);
             } while (shinyValue < SHINY_ODDS);
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 1/4096
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 2%
             do
             {
                 value = Random32();
                 shinyValue = GET_SHINY_VALUE(value, personality);
-            } while (shinyValue < 16);
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 1/2048
+            } while (shinyValue < 1311);
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 10%
             do
             {
                 value = Random32();
                 shinyValue = GET_SHINY_VALUE(value, personality);
-            } while (shinyValue < 32);
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 1/1024
+            } while (shinyValue < 6554);
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 50%
             do
             {
                 value = Random32();
                 shinyValue = GET_SHINY_VALUE(value, personality);
-            } while (shinyValue < 64);
-        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 1/512
+            } while (shinyValue < 32768);
+        else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 90%
             do
             {
                 value = Random32();
                 shinyValue = GET_SHINY_VALUE(value, personality);
-            } while (shinyValue < 128);
+            } while (shinyValue < 58982);
     }
     else if (otIdType == OT_ID_PRESET)
     {
@@ -10771,9 +10771,9 @@ const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 p
             return gMonPaletteTable[species].data;
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 1/4096
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 2%
     {
-        if (shinyValue < 16 && personality !=0)
+        if (shinyValue < 1311 && personality !=0)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -10809,9 +10809,9 @@ const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 p
             return gMonPaletteTable[species].data;
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 1/2048
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 10%
     {
-        if (shinyValue < 32 && personality !=0)
+        if (shinyValue < 6554 && personality !=0)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -10847,9 +10847,9 @@ const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 p
             return gMonPaletteTable[species].data;
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 1/1024
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 50%
     {
-        if (shinyValue < 64 && personality !=0)
+        if (shinyValue < 32768 && personality !=0)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -10885,9 +10885,9 @@ const u32 *GetMonSpritePalFromSpeciesAndPersonality(u16 species, u32 otId, u32 p
             return gMonPaletteTable[species].data;
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 1/512
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 90%
     {
-        if (shinyValue < 128 && personality !=0)
+        if (shinyValue < 58982 && personality !=0)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -10976,9 +10976,9 @@ const struct CompressedSpritePalette *GetMonSpritePalStructFromOtIdPersonality(u
             return &gMonPaletteTable[species];
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 1/4096
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 2%
     {
-        if (shinyValue < 16)
+        if (shinyValue < 1311)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -11014,9 +11014,9 @@ const struct CompressedSpritePalette *GetMonSpritePalStructFromOtIdPersonality(u
             return &gMonPaletteTable[species];
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 1/2048
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 10%
     {
-        if (shinyValue < 32)
+        if (shinyValue < 6554)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -11052,9 +11052,9 @@ const struct CompressedSpritePalette *GetMonSpritePalStructFromOtIdPersonality(u
             return &gMonPaletteTable[species];
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 1/1024
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 50%
     {
-        if (shinyValue < 64)
+        if (shinyValue < 32768)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -11090,9 +11090,9 @@ const struct CompressedSpritePalette *GetMonSpritePalStructFromOtIdPersonality(u
             return &gMonPaletteTable[species];
         }
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 1/512
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 90%
     {
-        if (shinyValue < 128)
+        if (shinyValue < 58982)
         {
             if ((species == SPECIES_PIKACHU
                 || species == SPECIES_RAICHU
@@ -11307,27 +11307,27 @@ bool8 IsShinyOtIdPersonality(u32 otId, u32 personality)
             retVal = TRUE;
         return retVal;
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 1/4096
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 1) // 2%
     {
-        if (shinyValue < 16)
+        if (shinyValue < 1311)
             retVal = TRUE;
         return retVal;
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 1/2048
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 2) // 10%
     {
-        if (shinyValue < 32)
+        if (shinyValue < 6554)
             retVal = TRUE;
         return retVal;
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 1/1024
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 3) // 50%
     {
-        if (shinyValue < 64)
+        if (shinyValue < 32768)
             retVal = TRUE;
         return retVal;
     }
-    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 1/512
+    else if (gSaveBlock1Ptr->tx_Features_ShinyChance == 4) // 90%
     {
-        if (shinyValue < 128)
+        if (shinyValue < 58982)
             retVal = TRUE;
         return retVal;
     }
